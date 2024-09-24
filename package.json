@@ -107,7 +107,7 @@
     "yaml": "^2.5.1"
   },
   "scripts": {
-    "start": "vite"
+    "start": "node init && vite"
   },
   "keywords": [],
   "author": "",
